@@ -1,0 +1,9 @@
+{
+  "_SUP": ["todo: son sitios virtuales, no corresponden a direcciones reales"],
+  "sitios": [
+    {"id": "E1", "tipo": "centro con tránsito", "delta_t": 0.8, "altitud_m": 34, "sombra": 0.10, "trafico_ppm": 90},
+    {"id": "E2", "tipo": "residencial", "delta_t": 0.3, "altitud_m": 40, "sombra": 0.05, "trafico_ppm": 45},
+    {"id": "E3", "tipo": "borde costero", "delta_t": -0.6, "altitud_m": 5, "sombra": 0.0, "trafico_ppm": 20},
+    {"id": "E4", "tipo": "calle arbolada", "delta_t": -0.2, "altitud_m": 60, "sombra": 0.45, "trafico_ppm": 30}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "nombre": "adc2_con_wifi",
+  "descripcion": "La salida analógica del YL-83 en GPIO 34 (ADC1) y en GPIO 4 (ADC2), con el WiFi encendido al leer.",
+  "demuestra": "En ADC2 no se obtiene ninguna lectura de lluvia con el WiFi activo. La validación de pines rechaza ese montaje; aquí se omite para ver el efecto.",
+  "mes": "febrero",
+  "dias": 1,
+  "montaje": {"wifi_durante_lectura": true},
+  "variantes": [
+    {"nombre": "adc1"},
+    {"nombre": "adc2", "montaje": {"pines": {"YL83_AO": 4}, "omitir_validacion_pines": true}}
+  ],
+  "esperado": [
+    {"variante": "adc1", "dato": "lecturas_por_variable.lluvia", "op": "==", "valor": 1152},
+    {"variante": "adc2", "dato": "lecturas_por_variable.lluvia", "op": "==", "valor": 0},
+    {"variante": "adc2", "dato": "eventos.error_yl83", "op": "==", "valor": 1152}
+  ]
+}

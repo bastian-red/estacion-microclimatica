@@ -1,0 +1,18 @@
+{
+  "nombre": "semana_nublada",
+  "descripcion": "Una semana cubierta de agosto en E4, el sitio con más sombra, con el CCS811 en modo 1 y en modo 3.",
+  "demuestra": "Cuánto se descarga la batería en el peor sitio, y cuánto cambia si el CCS811 mide cada 60 s en lugar de cada segundo.",
+  "mes": "agosto",
+  "dias": 7,
+  "estaciones": ["E4"],
+  "cambios": {"clima.meses.agosto.nubosidad": 1.0, "clima.nubes_sd": 0.05},
+  "variantes": [
+    {"nombre": "modo_1", "cambios": {"sensores.modo_ccs811": 1}},
+    {"nombre": "modo_3", "cambios": {"sensores.modo_ccs811": 3}}
+  ],
+  "esperado": [
+    {"variante": "modo_1", "dato": "omitidas_sin_energia", "op": "==", "valor": 0},
+    {"variante": "modo_1", "dato": "carga_minima", "op": "<=", "valor": 0.9},
+    {"variante": "modo_3", "dato": "carga_minima", "op": ">=", "valor": 0.95}
+  ]
+}

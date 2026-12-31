@@ -1,0 +1,15 @@
+{
+  "nombre": "ccs811_ciclado",
+  "descripcion": "El CCS811 con alimentación permanente frente a cortarle la alimentación entre muestras.",
+  "demuestra": "Si se apaga entre muestras nunca completa los 20 minutos de estabilización: ninguna lectura de gas es confiable.",
+  "mes": "febrero",
+  "dias": 2,
+  "variantes": [
+    {"nombre": "permanente"},
+    {"nombre": "ciclado", "montaje": {"ccs811_alimentacion": "ciclada"}}
+  ],
+  "esperado": [
+    {"variante": "permanente", "dato": "gas_confiable_pct", "op": ">=", "valor": 99},
+    {"variante": "ciclado", "dato": "gas_confiable_pct", "op": "==", "valor": 0}
+  ]
+}

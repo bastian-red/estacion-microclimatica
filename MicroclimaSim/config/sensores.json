@@ -1,0 +1,14 @@
+{
+  "_SUP": ["error.*", "yl83.*", "modo_ccs811"],
+  "_nota": "Los sesgos se ajustaron para que el RMSE sin calibrar caiga cerca de la referencia (0.74 C) dentro de la tolerancia de +-1.0 C.",
+  "mtreg": 31,
+  "modo_ccs811": 1,
+  "yl83": {"ao_seco": 4095, "ao_mojado": 1100, "umbral_do": 3000},
+  "error": {
+    "temperatura": {"sesgo_min": 0.45, "sesgo_max": 1.0, "ganancia_sd": 0.02, "centro": 22.0, "ruido_sd": 0.105},
+    "humedad": {"sesgo_min": 0.5, "sesgo_max": 3.0, "ganancia_sd": 0.02, "centro": 80.0, "ruido_sd": 0.4},
+    "presion": {"sesgo_min": 0.2, "sesgo_max": 1.0, "ganancia_sd": 0.0, "centro": 1010.0, "ruido_sd": 0.05},
+    "iluminancia": {"ganancia_sd": 0.09},
+    "eco2": {"deriva_ppm_dia": 1.5, "ruido_sd": 8.0, "tvoc_por_ppm": 0.15}
+  }
+}

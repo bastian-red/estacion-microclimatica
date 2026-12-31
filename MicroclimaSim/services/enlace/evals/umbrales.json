@@ -1,0 +1,4 @@
+[
+  {"metrica": "entrega_directa", "nombre": "Entrega directa (%)", "min": 91, "max": 94},
+  {"metrica": "entrega_tras_reenvio", "nombre": "Entrega tras reenvío desde microSD (%)", "min": 100, "max": 100}
+]

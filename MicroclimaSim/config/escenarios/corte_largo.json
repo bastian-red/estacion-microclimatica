@@ -1,0 +1,14 @@
+{
+  "nombre": "corte_largo",
+  "descripcion": "48 horas sin enlace en las cuatro estaciones, a partir del segundo día.",
+  "demuestra": "La cola en microSD conserva todas las muestras y las reenvía en orden, sin pérdidas ni duplicados.",
+  "mes": "febrero",
+  "dias": 5,
+  "cambios": {"enlace.cortes_por_dia": 0},
+  "montaje": {"cortes": [[24, 48]]},
+  "esperado": [
+    {"dato": "metricas.entrega_directa", "op": "<=", "valor": 62},
+    {"dato": "metricas.entrega_tras_reenvio", "op": "==", "valor": 100},
+    {"dato": "lecturas_por_variable.temperatura", "op": "==", "valor": 5760}
+  ]
+}

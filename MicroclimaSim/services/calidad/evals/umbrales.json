@@ -1,0 +1,8 @@
+[
+  {"metrica": "rmse_sin_calibrar", "nombre": "RMSE de temperatura sin calibrar (C)", "min": 0.55, "max": 1.05},
+  {"metrica": "rmse_calibrada", "nombre": "RMSE de temperatura calibrada (C)", "min": 0, "max": 0.13},
+  {"metrica": "picos_detectados", "nombre": "Picos detectados (%)", "min": 99, "max": 100},
+  {"metrica": "congelado_3", "nombre": "Sensor congelado, 3 pruebas (%)", "min": 0, "max": 1},
+  {"metrica": "congelado_4", "nombre": "Sensor congelado, 4 pruebas (%)", "min": 99, "max": 100},
+  {"metrica": "falsos", "nombre": "Datos buenos marcados por error (%)", "min": 0, "max": 0.2}
+]

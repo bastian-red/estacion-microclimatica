@@ -1,0 +1,16 @@
+{
+  "_SUP": ["umbrales, fallas y ruido de los patrones"],
+  "dias_calibracion": 7,
+  "patron_ruido_sd": 0.05,
+  "panel": {"calibracion_h": 24, "patron_sd": {"temperatura": 0.05, "humedad": 0.5, "presion": 0.05, "iluminancia": 200, "eco2": 5}},
+  "limites": {
+    "temperatura": {"min": 0, "max": 45, "tasa": 2.0, "ventana": 7, "k": 5, "atipico_piso": 1.5, "repetidos": 12},
+    "humedad": {"min": 0, "max": 100, "tasa": 15, "ventana": 7, "k": 5, "atipico_piso": 10},
+    "presion": {"min": 950, "max": 1050, "tasa": 1.5, "ventana": 7, "k": 5, "atipico_piso": 1.0, "repetidos": 12},
+    "eco2": {"min": 400, "max": 29206},
+    "tvoc": {"min": 0, "max": 32768},
+    "iluminancia": {"min": 0, "max": 125000},
+    "lluvia": {"min": 0, "max": 4095}
+  },
+  "fallas": {"pico_prob": 0.002, "pico_min": 3.0, "pico_max": 8.0, "congelado_h": 6, "congelado_n": 1}
+}

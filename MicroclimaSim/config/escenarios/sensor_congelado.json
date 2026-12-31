@@ -1,0 +1,12 @@
+{
+  "nombre": "sensor_congelado",
+  "descripcion": "El BME280 repite el mismo valor de temperatura durante 6 horas en cada estación.",
+  "demuestra": "Las tres pruebas del informe (rango, tasa y atípicos) no ven un sensor congelado. La de persistencia sí.",
+  "mes": "febrero",
+  "dias": 3,
+  "cambios": {"calidad.fallas.pico_prob": 0, "calidad.fallas.congelado_n": 1},
+  "esperado": [
+    {"dato": "metricas.congelado_3", "op": "<=", "valor": 1},
+    {"dato": "metricas.congelado_4", "op": ">=", "valor": 99}
+  ]
+}

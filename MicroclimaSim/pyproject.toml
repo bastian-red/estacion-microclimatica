@@ -1,0 +1,19 @@
+[project]
+name = "microclimasim"
+version = "1.0.0"
+description = "Simulador de la estación microclimática (datos sintéticos)"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2"]
+
+[project.optional-dependencies]
+mqtt = ["paho-mqtt>=2"]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["services", "tests"]
+addopts = "--import-mode=importlib"
+markers = [
+    "compuerta: pruebas rápidas para cada commit",
+    "firmware: necesita el binario nativo de ../PlataformIO",
+]

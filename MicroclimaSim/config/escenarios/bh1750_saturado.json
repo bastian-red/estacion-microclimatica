@@ -1,0 +1,17 @@
+{
+  "nombre": "bh1750_saturado",
+  "descripcion": "Tres días de cielo despejado con el BH1750 en MTreg 69 y en MTreg 31.",
+  "demuestra": "Con el valor de fábrica el sensor llega a su tope durante gran parte del día. Con MTreg 31 casi no ocurre.",
+  "mes": "febrero",
+  "dias": 3,
+  "cambios": {"clima.meses.febrero.nubosidad": 0, "calidad.fallas.pico_prob": 0, "calidad.fallas.congelado_n": 0},
+  "variantes": [
+    {"nombre": "mtreg_69", "cambios": {"sensores.mtreg": 69}},
+    {"nombre": "mtreg_31", "cambios": {"sensores.mtreg": 31}}
+  ],
+  "esperado": [
+    {"variante": "mtreg_69", "dato": "metricas.saturadas_69", "op": ">=", "valor": 40},
+    {"variante": "mtreg_69", "dato": "eventos.bh1750_saturado", "op": ">=", "valor": 500},
+    {"variante": "mtreg_31", "dato": "metricas.saturadas_31", "op": "<=", "valor": 5}
+  ]
+}

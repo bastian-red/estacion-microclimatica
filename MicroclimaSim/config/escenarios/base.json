@@ -1,0 +1,11 @@
+{
+  "nombre": "base",
+  "descripcion": "Cuatro estaciones en febrero con picos, un tramo congelado por estación y cortes de enlace.",
+  "demuestra": "El funcionamiento normal del diseño con MTreg 31 y cuatro pruebas de calidad.",
+  "mes": "febrero",
+  "dias": 30,
+  "esperado": [
+    {"dato": "metricas.entrega_tras_reenvio", "op": "==", "valor": 100},
+    {"dato": "metricas.rmse_calibrada", "op": "<=", "valor": 0.13}
+  ]
+}

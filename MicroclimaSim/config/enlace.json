@@ -1,0 +1,8 @@
+{
+  "_SUP": ["todo"],
+  "cortes_por_dia": 0.2,
+  "corte_medio_h": 7.5,
+  "perdida": 0.012,
+  "perdida_confirmacion": 0.004,
+  "lote_reenvio": 60
+}

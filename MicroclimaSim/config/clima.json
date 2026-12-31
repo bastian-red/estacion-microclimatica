@@ -1,0 +1,27 @@
+{
+  "_SUP": ["todo salvo latitud, longitud, t_min, t_max y hr"],
+  "latitud": -8.11,
+  "longitud": -79.03,
+  "meses": {
+    "febrero": {"inicio": "2026-02-01T00:00:00-05:00", "t_min": 19.7, "t_max": 26.2, "hr": 84, "nubosidad": 0.83, "lluvia_por_dia": 0.08},
+    "agosto": {"inicio": "2026-08-01T00:00:00-05:00", "t_min": 15.3, "t_max": 20.6, "hr": 85, "nubosidad": 0.95, "lluvia_por_dia": 0.03}
+  },
+  "anomalia_sd": 0.7,
+  "t_phi": 0.98,
+  "t_sd": 0.2,
+  "hr_por_grado": 3.0,
+  "hr_phi": 0.97,
+  "hr_sd": 1.5,
+  "p_marea_hpa": 1.2,
+  "p_phi": 0.995,
+  "p_sd": 0.8,
+  "nubes_phi": 0.98,
+  "nubes_sd": 0.3,
+  "lux_por_wm2": 110,
+  "co2_base": 420,
+  "co2_phi": 0.9,
+  "co2_sd": 6.0,
+  "trafico_ancho_h": 1.0,
+  "lluvia_dur_h": 1.5,
+  "secado_min": 25
+}

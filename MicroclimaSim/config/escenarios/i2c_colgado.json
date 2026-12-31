@@ -1,0 +1,14 @@
+{
+  "nombre": "i2c_colgado",
+  "descripcion": "El CCS811 deja de responder durante 12 horas en las cuatro estaciones.",
+  "demuestra": "La estación registra el error, sigue con los demás sensores y recupera el gas cuando el dispositivo vuelve.",
+  "mes": "febrero",
+  "dias": 2,
+  "montaje": {"i2c_colgado": {"direccion": "0x5A", "inicio_h": 12, "horas": 12}},
+  "esperado": [
+    {"dato": "eventos.error_ccs811", "op": "==", "valor": 576},
+    {"dato": "lecturas_por_variable.temperatura", "op": "==", "valor": 2304},
+    {"dato": "lecturas_por_variable.iluminancia", "op": "==", "valor": 2304},
+    {"dato": "lecturas_por_variable.eco2", "op": "==", "valor": 1728}
+  ]
+}

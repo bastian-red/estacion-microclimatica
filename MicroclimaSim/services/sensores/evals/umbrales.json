@@ -1,0 +1,4 @@
+[
+  {"metrica": "saturadas_69", "nombre": "Lecturas diurnas saturadas, MTreg 69 (%)", "min": 16, "max": 32},
+  {"metrica": "saturadas_31", "nombre": "Lecturas diurnas saturadas, MTreg 31 (%)", "min": 0, "max": 1}
+]

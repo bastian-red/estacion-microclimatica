@@ -1,0 +1,20 @@
+{
+  "_SUP": ["eficiencia_carga", "histeresis", "consumo.*"],
+  "_nota": "Los consumos del CCS811 salen de la hoja de datos a 1.8 V. La corriente real vista por la batería depende del módulo y del regulador: hay que medirla.",
+  "capacidad_mah": 3400,
+  "fraccion_util": 0.8,
+  "tension_v": 3.7,
+  "panel_w": 3.0,
+  "eficiencia_carga": 0.7,
+  "carga_max_ma": 1000,
+  "histeresis": 0.05,
+  "consumo": {
+    "ccs811_modo_ma": {"0": 0.02, "1": 26.0, "2": 3.9, "3": 0.7},
+    "reposo_ma": 0.2,
+    "esp32_activo_ma": 80,
+    "esp32_activo_s": 3.5,
+    "wifi_ma": 120,
+    "wifi_s": 1.5,
+    "apagada_ma": 0.05
+  }
+}
